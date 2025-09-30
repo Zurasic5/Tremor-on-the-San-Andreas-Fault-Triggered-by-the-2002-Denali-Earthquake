@@ -1,0 +1,1 @@
+# Tremor-on-the-San-Andreas-Fault-Triggered-by-the-2002-Denali-Earthquake
